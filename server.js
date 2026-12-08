@@ -156,7 +156,7 @@ app.get("/lives", async (req, res) => {
   }
 });
 
-// Send live transaction totals to all clients
+// Send live transaction totals to all client
 const sendTransactionTotals = async (socket = null) => {
   try {
     const result = await pool.query(`
