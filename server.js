@@ -192,7 +192,7 @@ const sendTotalUserCount = async (socket = null) => {
     );
     const totalUsers = result.rows[0].totalusers;
 
-    // Send user count to a specific socket or broadcast to all clients
+    // Send user count to a specific socket or broadcast to all client
     if (socket) {
       socket.emit("totalUserCount", totalUsers);
     } else {
