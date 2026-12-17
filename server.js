@@ -63,7 +63,7 @@ io.on("connection", (socket) => {
   console.log("A user connected: ", socket.id);
   liveClients.push(socket.id);
 
-  // Send initial user count and transaction totals to the client
+  // Send initial user count and transaction totals to the clients
   sendTransactionTotals(socket);
   sendTotalUserCount(socket);
 
